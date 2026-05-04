@@ -40,7 +40,7 @@ Regards,
 Jenkins CI
                         """,
                         attachLog: true,
-                        to: ‘inuri.au@gmail.com'
+                        to: "inuri.au" + "@" + "gmail.com"
                     )
                 }
             }
@@ -75,7 +75,7 @@ Regards,
 Jenkins CI
                         """,
                         attachLog: true,
-                        to: ‘inuri.au@gmail.com'
+                        to: "inuri.au" + "@" + "gmail.com"
                     )
                 }
             }
